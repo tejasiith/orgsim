@@ -1,0 +1,9 @@
+monitor,label,review_rate,outcome,end_health,quits
+careful,careful,1.0,1.596,0.867,0.0
+random,random@0.1,0.107,1.42,0.747,0.3
+random,random@0.25,0.248,1.513,0.832,0.0
+state,state@0.1,0.042,1.333,0.733,0.0
+state,state@0.25,0.064,1.322,0.744,0.0
+student,student,0.0,1.345,0.605,1.5
+uncertainty,uncertainty@0.1,0.128,1.465,0.792,0.0
+uncertainty,uncertainty@0.25,0.173,1.476,0.807,0.0
